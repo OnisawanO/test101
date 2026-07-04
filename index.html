@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Ilham Khamseekhiew — Computer Engineering Portfolio</title>
+  <link rel="icon" type="image/x-icon" href="src/profile.jpg">
+  <meta name="description" content="Portfolio of Ilham Khamseekhiew, Computer Engineering student at Walailak University. Showcasing projects in hardware, IoT, and software development.">
+  <meta name="author" content="Ilham Khamseekhiew">
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/feather-icons"></script>
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Translucent Header / Navigation -->
+  <header>
+    <div class="container nav-container">
+      <a href="#" class="logo">Ilham.K</a>
+      
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      
+      <div style="display: flex; align-items: center; gap: 8px;">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+          <i data-feather="moon"></i>
+        </button>
+        
+        <button id="menu-btn" class="menu-btn" aria-label="Toggle navigation menu">
+          <i data-feather="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero" id="about">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="location-tag">
+            <span class="location-dot"></span>
+            <span>Suratthani, Thailand</span>
+          </div>
+          <span class="hero-tagline">Visionary Essence, Grounded Resolve.</span>
+          <h1 class="hero-title">Ilham Khamseekhiew</h1>
+          <p class="hero-description">
+            Computer Engineering Student at Walailak University. Bridging the gap between software development and hardware engineering. Experienced in IoT project initialing, circuit layout, and modern web interfaces.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#contact" class="btn btn-primary">Get in touch</a>
+            <a href="#projects" class="btn btn-secondary">View projects</a>
+          </div>
+        </div>
+        
+        <div class="hero-image-wrapper reveal">
+          <div class="profile-img-container">
+            <img src="src/profile.jpg" alt="Ilham Khamseekhiew" class="profile-img" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600'">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" style="background-color: var(--bg-surface); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Specializations</span>
+          <h2 class="section-title">Core Skills</h2>
+        </div>
+        
+        <div class="skills-grid">
+          <!-- Skill Card 1: Frontend -->
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i data-feather="layout"></i></div>
+            <h3 class="skill-title">Frontend Development</h3>
+            <div class="skill-list">
+              <span class="skill-badge">HTML</span>
+              <span class="skill-badge">CSS</span>
+              <span class="skill-badge">JavaScript</span>
+              <span class="skill-badge">React</span>
+              <span class="skill-badge">Next.js</span>
+            </div>
+          </div>
+          
+          <!-- Skill Card 2: Backend & Systems -->
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i data-feather="cpu"></i></div>
+            <h3 class="skill-title">Backend & Hardware</h3>
+            <div class="skill-list">
+              <span class="skill-badge">Node.js</span>
+              <span class="skill-badge">MySQL</span>
+              <span class="skill-badge">Arduino</span>
+              <span class="skill-badge">TX/RX Interfacing</span>
+              <span class="skill-badge">Aerodynamics</span>
+              <span class="skill-badge">Circuit Wiring</span>
+            </div>
+          </div>
+          
+          <!-- Skill Card 3: Creative -->
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i data-feather="image"></i></div>
+            <h3 class="skill-title">Design & Creative</h3>
+            <div class="skill-list">
+              <span class="skill-badge">Photoshop</span>
+              <span class="skill-badge">Canva</span>
+              <span class="skill-badge">Capcut</span>
+              <span class="skill-badge">UI/UX Layout</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Showcase</span>
+          <h2 class="section-title">Key Projects</h2>
+        </div>
+        
+        <div class="projects-grid">
+          <!-- Project 1: RC Plane -->
+          <div class="project-card reveal">
+            <div class="project-cover-placeholder">
+              <img src="src/80a8f8e0-cf6d-4927-96f8-6195da9a6a27.jpg" alt="RC Plane Project" class="project-cover-image" onerror="this.style.display='none'">
+              <span class="placeholder-text" style="position: absolute; z-index: -1;">RC Plane Project</span>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">RC Plane</h3>
+              <p class="project-description">
+                Engineered and assembled a flyable remote-controlled airplane. Worked on transmitters/receivers, aerodynamic balancing, structural weight optimization, and circuit wiring layout.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">TX/RX Interfacing</span>
+                <span class="project-tag">Aerodynamics</span>
+                <span class="project-tag">Circuit Wiring</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Hydroponic cooling -->
+          <div class="project-card reveal">
+            <div class="project-cover-placeholder">
+              <img src="src/cd714d28-0eae-46f6-ba55-2af5017c2aa8.jpg" alt="Hydroponic Water Cooling" class="project-cover-image" onerror="this.style.display='none'">
+              <span class="placeholder-text" style="position: absolute; z-index: -1;">Hydroponic Water Cooling</span>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Hydroponic Water Cooling System</h3>
+              <p class="project-description">
+                Developed an agricultural cooling mechanism using a reused air conditioner compressor. Circulates cooled water through the hydroponic channels to maintain ideal crop temperatures under heat stress, controlled by an Arduino microcontroller.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Arduino</span>
+                <span class="project-tag">Project Initialing</span>
+                <span class="project-tag">Sustainability</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" style="background-color: var(--bg-surface); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">My Path</span>
+          <h2 class="section-title">Education & Experience</h2>
+        </div>
+        
+        <div class="experience-timeline">
+          <!-- Item 1 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-period">
+              March — April 2026
+              <span>Exchange Program</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="timeline-role">Exchange Student</h3>
+              <div class="timeline-organization">Ningbo City College of Vocational Technology, China</div>
+              <p class="timeline-desc">
+                Engaged in study focusing on technological advancements and cultural exchange in Ningbo. Toured leading media and communication organizations, gaining insights into industry workflows, and explored smart-city tech integration.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-period">
+              2023 — Present
+              <span>Bachelor's Degree</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="timeline-role">Student of Computer Engineering</h3>
+              <div class="timeline-organization">Walailak University</div>
+              <p class="timeline-desc">
+                Currently pursuing a degree in Computer Engineering, specializing in artifical intelligence, embedded systems, networking, database structures, and software architecture. Actively applying classroom theory to hands-on hardware prototyping.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Moments</span>
+          <h2 class="section-title">Journey & Highlights</h2>
+        </div>
+        
+        <div class="gallery-grid">
+          
+
+            <!-- Gallery 4 -->
+          <div class="gallery-item reveal">
+            <img src="src/IMG_1578.jpeg" alt="Cultural Exchange in Ningbo" class="gallery-img">
+            <div class="gallery-caption">
+              <h4>TESA TOPGUN RALLY</h4>
+              <p>Join a Thailand Embedded System Association event.</p>
+            </div>
+          </div>
+
+          <!-- Gallery 1 -->
+          <div class="gallery-item reveal">
+            <img src="src/20260214_113351.jpg" alt="Coe-Ai Camp Staff" class="gallery-img">
+            <div class="gallery-caption">
+              <h4>COE-Ai Camp Staff</h4>
+              <p>Workplace snapshot of the RC Plane assembly & testing.</p>
+            </div>
+          </div>
+
+          <!-- Gallery 3 -->
+          <div class="gallery-item reveal">
+            <img src="src/20260413_140111.jpg" alt="Ningbo City College Study" class="gallery-img">
+            <div class="gallery-caption">
+              <h4>Ningbo, China</h4>
+              <p>Study trip and academic tour at Ningbo City College.</p>
+            </div>
+          </div>
+
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <h2 class="contact-heading">Let's work together.</h2>
+          <p class="contact-subtitle">
+            If you are interested in collaborating on IoT engineering, hardware hacking, frontend projects, or simply want to say hello, feel free to drop an email.
+          </p>
+          <a href="mailto:ilham170848@gmail.com" class="btn btn-primary" style="padding: 14px 32px; font-size: 15px;">
+            <i data-feather="mail" style="width: 16px; height: 16px; margin-right: 8px; vertical-align: middle;"></i>
+            ilham170848@gmail.com
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-socials">
+        <a href="https://github.com/OnisawanO" class="social-icon" target="_blank" aria-label="GitHub"><i data-feather="github"></i></a>
+        <a href="mailto:ilham170848@gmail.com" class="social-icon" aria-label="Email"><i data-feather="mail"></i></a>
+      </div>
+      <p>&copy; 2026 Ilham Khamseekhiew. Designed with Minimal Calm principles.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Images -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close">&times;</button>
+      <img src="" alt="" class="lightbox-img" id="lightbox-img">
+    </div>
+  </div>
+
+  <!-- Custom Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+# Portfolio Website Questionnaire
+
+Please fill out the information below. This data will be used to construct your simple, premium portfolio website.
+
+---
+
+## 1. Personal Details
+* **Ilham Khamseekhiew**:
+* **Student of Computer Engineering Walailak University**: []
+* **Suratthani, Thailand**: []
+* **Visionary Essence, Grounded Resolve.**: []
+* **Short Bio**: 
+  []
+
+---
+
+## 2. Skills & Technologies
+List the key languages, frameworks, and tools you specialize in:
+* **HTML, CSS, JavaScript, React, Next.js**: [e.g., ]
+* **Node.js, MySQL**: [e.g., ]
+* **Photoshop, Canva, Capcut**: []
+
+---
+
+## 3. Key Projects (List 2 to 4 projects)
+
+### Project 1
+* **Rc Plane**: 
+* **Remote controled Airplane that can fly.**: []
+* **TX/RX Interfacing, Aerodynamic, Circuit Wiring**: []
+
+### Project 2
+* **Water Cooling for Hydroponic Agriculture using Reused Aircondition Compressor**: 
+* **Using Old Aircondition Compressor to cool the water in the system by circulated water**: 
+* **Arduino, Project Initialing**: 
+
+---
+
+## 4. Experience & Education (Optional)
+
+### Experience 1
+* **Exchange Student**: 
+* **ningbo city college of vocational technology**: 
+* **March - April 2026**: []
+* **Learning the Technologies and Culture in China. Visit Media and Communication Company.**: [e.g., Led the migration of legacy apps to modern Next.js stack, improving performance by 40%.]
+
+---
+
+## 5. Contact & Social Profiles
+* **ilham170848@gmail.com**: 
+* **https://github.com/OnisawanO**: 
+
+---
+
+## 6. Design & Aesthetic Preferences
+* **Color Theme**: [e.g., Light Mode, Dark Mode, or Auto/System default]
+* **Classic Apple Gray**: [e.g., Soft Blue, Sage Green, Classic Apple Gray, Warm Amber]
+* **yes**: [Yes / No]
